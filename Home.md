@@ -2,6 +2,6 @@
 Welcome to the puffadder wiki!
 
 ## Topics
-[[@to_string|tostring]]
-[[@builder|builder]]
-[[@constructor|constructor]]
+[[@to_string|tostring]]<br>
+[[@builder|builder]]<br>
+[[@constructor|constructor]]<br>
